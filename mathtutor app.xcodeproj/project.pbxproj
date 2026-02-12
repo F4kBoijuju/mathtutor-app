@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		5A040F422F3E5A37004D926E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A040F292F3E5A35004D926E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A040F302F3E5A35004D926E;
+			remoteInfo = "mathtutor app";
+		};
+		5A040F4C2F3E5A37004D926E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A040F292F3E5A35004D926E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A040F302F3E5A35004D926E;
+			remoteInfo = "mathtutor app";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5A040F312F3E5A35004D926E /* mathtutor app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "mathtutor app.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A040F412F3E5A37004D926E /* mathtutor appTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "mathtutor appTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A040F4B2F3E5A37004D926E /* mathtutor appUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "mathtutor appUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5A040F332F3E5A35004D926E /* mathtutor app */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "mathtutor app";
+			sourceTree = "<group>";
+		};
+		5A040F442F3E5A37004D926E /* mathtutor appTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "mathtutor appTests";
+			sourceTree = "<group>";
+		};
+		5A040F4E2F3E5A37004D926E /* mathtutor appUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "mathtutor appUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5A040F2E2F3E5A35004D926E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A040F3E2F3E5A37004D926E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A040F482F3E5A37004D926E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5A040F282F3E5A35004D926E = {
+			isa = PBXGroup;
+			children = (
+				5A040F332F3E5A35004D926E /* mathtutor app */,
+				5A040F442F3E5A37004D926E /* mathtutor appTests */,
+				5A040F4E2F3E5A37004D926E /* mathtutor appUITests */,
+				5A040F322F3E5A35004D926E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5A040F322F3E5A35004D926E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5A040F312F3E5A35004D926E /* mathtutor app.app */,
+				5A040F412F3E5A37004D926E /* mathtutor appTests.xctest */,
+				5A040F4B2F3E5A37004D926E /* mathtutor appUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5A040F302F3E5A35004D926E /* mathtutor app */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A040F552F3E5A37004D926E /* Build configuration list for PBXNativeTarget "mathtutor app" */;
+			buildPhases = (
+				5A040F2D2F3E5A35004D926E /* Sources */,
+				5A040F2E2F3E5A35004D926E /* Frameworks */,
+				5A040F2F2F3E5A35004D926E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5A040F332F3E5A35004D926E /* mathtutor app */,
+			);
+			name = "mathtutor app";
+			packageProductDependencies = (
+			);
+			productName = "mathtutor app";
+			productReference = 5A040F312F3E5A35004D926E /* mathtutor app.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5A040F402F3E5A37004D926E /* mathtutor appTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A040F582F3E5A37004D926E /* Build configuration list for PBXNativeTarget "mathtutor appTests" */;
+			buildPhases = (
+				5A040F3D2F3E5A37004D926E /* Sources */,
+				5A040F3E2F3E5A37004D926E /* Frameworks */,
+				5A040F3F2F3E5A37004D926E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5A040F432F3E5A37004D926E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5A040F442F3E5A37004D926E /* mathtutor appTests */,
+			);
+			name = "mathtutor appTests";
+			packageProductDependencies = (
+			);
+			productName = "mathtutor appTests";
+			productReference = 5A040F412F3E5A37004D926E /* mathtutor appTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5A040F4A2F3E5A37004D926E /* mathtutor appUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A040F5B2F3E5A37004D926E /* Build configuration list for PBXNativeTarget "mathtutor appUITests" */;
+			buildPhases = (
+				5A040F472F3E5A37004D926E /* Sources */,
+				5A040F482F3E5A37004D926E /* Frameworks */,
+				5A040F492F3E5A37004D926E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5A040F4D2F3E5A37004D926E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5A040F4E2F3E5A37004D926E /* mathtutor appUITests */,
+			);
+			name = "mathtutor appUITests";
+			packageProductDependencies = (
+			);
+			productName = "mathtutor appUITests";
+			productReference = 5A040F4B2F3E5A37004D926E /* mathtutor appUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5A040F292F3E5A35004D926E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					5A040F302F3E5A35004D926E = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					5A040F402F3E5A37004D926E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 5A040F302F3E5A35004D926E;
+					};
+					5A040F4A2F3E5A37004D926E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 5A040F302F3E5A35004D926E;
+					};
+				};
+			};
+			buildConfigurationList = 5A040F2C2F3E5A35004D926E /* Build configuration list for PBXProject "mathtutor app" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5A040F282F3E5A35004D926E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5A040F322F3E5A35004D926E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5A040F302F3E5A35004D926E /* mathtutor app */,
+				5A040F402F3E5A37004D926E /* mathtutor appTests */,
+				5A040F4A2F3E5A37004D926E /* mathtutor appUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5A040F2F2F3E5A35004D926E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A040F3F2F3E5A37004D926E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A040F492F3E5A37004D926E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5A040F2D2F3E5A35004D926E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A040F3D2F3E5A37004D926E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A040F472F3E5A37004D926E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5A040F432F3E5A37004D926E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5A040F302F3E5A35004D926E /* mathtutor app */;
+			targetProxy = 5A040F422F3E5A37004D926E /* PBXContainerItemProxy */;
+		};
+		5A040F4D2F3E5A37004D926E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5A040F302F3E5A35004D926E /* mathtutor app */;
+			targetProxy = 5A040F4C2F3E5A37004D926E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5A040F532F3E5A37004D926E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5A040F542F3E5A37004D926E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5A040F562F3E5A37004D926E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"mathtutor app/Preview Content\"";
+				DEVELOPMENT_TEAM = Q3928SL2C3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Julian-Jaramillo.mathtutor-app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5A040F572F3E5A37004D926E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"mathtutor app/Preview Content\"";
+				DEVELOPMENT_TEAM = Q3928SL2C3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Julian-Jaramillo.mathtutor-app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5A040F592F3E5A37004D926E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q3928SL2C3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Julian-Jaramillo.mathtutor-appTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/mathtutor app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/mathtutor app";
+			};
+			name = Debug;
+		};
+		5A040F5A2F3E5A37004D926E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q3928SL2C3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Julian-Jaramillo.mathtutor-appTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/mathtutor app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/mathtutor app";
+			};
+			name = Release;
+		};
+		5A040F5C2F3E5A37004D926E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q3928SL2C3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Julian-Jaramillo.mathtutor-appUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "mathtutor app";
+			};
+			name = Debug;
+		};
+		5A040F5D2F3E5A37004D926E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q3928SL2C3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Julian-Jaramillo.mathtutor-appUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "mathtutor app";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5A040F2C2F3E5A35004D926E /* Build configuration list for PBXProject "mathtutor app" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A040F532F3E5A37004D926E /* Debug */,
+				5A040F542F3E5A37004D926E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A040F552F3E5A37004D926E /* Build configuration list for PBXNativeTarget "mathtutor app" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A040F562F3E5A37004D926E /* Debug */,
+				5A040F572F3E5A37004D926E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A040F582F3E5A37004D926E /* Build configuration list for PBXNativeTarget "mathtutor appTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A040F592F3E5A37004D926E /* Debug */,
+				5A040F5A2F3E5A37004D926E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A040F5B2F3E5A37004D926E /* Build configuration list for PBXNativeTarget "mathtutor appUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A040F5C2F3E5A37004D926E /* Debug */,
+				5A040F5D2F3E5A37004D926E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5A040F292F3E5A35004D926E /* Project object */;
+}
